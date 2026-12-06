@@ -1,0 +1,523 @@
+/* =============================================
+   하루만 (Just One Day) — AO3 Work Skin CSS
+   v3 — fixed image grid for AO3
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Josefin+Sans:wght@100;200;300&display=swap');
+
+/* ── BASE ── */
+#workskin {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  font-size: 1.08rem;
+  line-height: 2;
+  color: #dde7ef;
+  background: #07090f;
+}
+
+#workskin h2.heading {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  font-style: italic;
+  color: #d6e8f2;
+  border-bottom: 1px solid rgba(168,196,216,.15);
+  padding-bottom: 0.8rem;
+}
+
+/* ── PULL QUOTE ── */
+#workskin .pq {
+  display: block;
+  border-left: 2px solid #7aafc8;
+  padding: 0.7rem 1.2rem;
+  margin: 1.8rem 0;
+  color: #7aafc8;
+  font-style: italic;
+  font-size: 1.08rem;
+  background: rgba(122,175,200,.04);
+}
+
+/* ── SMALL LABELS ── */
+#workskin .ch-label {
+  display: block;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 200;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  color: #5a7a8a;
+  margin-bottom: 0.4rem;
+}
+
+/* ── KOREAN TITLE ── */
+#workskin .ko-title {
+  display: block;
+  font-size: 3rem;
+  font-weight: 300;
+  color: #d6e8f2;
+  letter-spacing: 0.12em;
+  text-align: center;
+  margin-bottom: 0.3rem;
+}
+
+/* ── DIVIDER ── */
+#workskin .divline {
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #a8c4d8, transparent);
+  margin: 1.5rem auto;
+}
+
+/* ── SCENE BREAK ── */
+#workskin .scene-break {
+  display: block;
+  text-align: center;
+  color: #5a7a8a;
+  letter-spacing: 0.4em;
+  margin: 2rem 0;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 200;
+  text-transform: uppercase;
+}
+
+/* ── CHOICE SECTION ── */
+#workskin .choice-section {
+  text-align: center;
+  padding: 1rem 0 2rem;
+}
+
+#workskin .choice-title {
+  font-size: 1.6rem;
+  font-weight: 300;
+  font-style: italic;
+  color: #d6e8f2;
+  margin-bottom: 0.5rem;
+}
+
+#workskin .choice-verse {
+  font-style: italic;
+  color: #c9d4e0;
+  line-height: 1.95;
+  margin-bottom: 1rem;
+}
+
+#workskin .choice-hint {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.58rem;
+  font-weight: 200;
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+  color: #5a7a8a;
+  margin-bottom: 2rem;
+  display: block;
+}
+
+/* ── OBJECTS GRID — inline-block trick ── */
+#workskin .objects-grid {
+  text-align: center;
+  font-size: 0;
+  margin: 0 auto 1rem;
+  width: 100%;
+}
+
+#workskin .obj-link {
+  display: inline-block;
+  vertical-align: top;
+  width: 30%;
+  margin: 0 1.5%;
+  text-decoration: none;
+  border: 1px solid rgba(168,196,216,.15);
+  background: rgba(12,21,32,.5);
+  font-size: 1rem;
+}
+
+#workskin .obj-link:hover {
+  border-color: rgba(168,196,216,.5);
+}
+
+/* Image wrapper keeps a fixed height via padding trick */
+#workskin .obj-img-wrap {
+  display: block;
+  width: 100%;
+  height: 0;
+  padding-bottom: 75%;
+  position: relative;
+  overflow: hidden;
+  background: #0c1520;
+}
+
+#workskin .obj-img-wrap img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  margin-top: -50%;
+  margin-left: -50%;
+}
+
+#workskin .obj-caption {
+  display: block;
+  padding: 0.7rem 0.5rem;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.55rem;
+  font-weight: 200;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #5a7a8a;
+  text-align: center;
+  border-top: 1px solid rgba(168,196,216,.08);
+}
+
+/* ── SHARED ENDING STYLES ── */
+#workskin .end-label {
+  display: block;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 200;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  margin-bottom: 0.9rem;
+  text-align: center;
+}
+
+#workskin .end-title {
+  font-size: 2.4rem;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.3;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+#workskin .end-divider {
+  display: block;
+  width: 50px;
+  height: 1px;
+  margin: 0 auto 2rem;
+}
+
+#workskin .end-text {
+  max-width: 520px;
+  margin: 0 auto 1.8rem;
+  font-size: 1.02rem;
+  line-height: 2.05;
+  font-weight: 300;
+}
+
+#workskin .end-closing {
+  font-style: italic;
+  font-size: 0.92rem;
+  line-height: 1.9;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* ── ENDING I: DREAM — light celeste ── */
+#workskin .end-dream {
+  background: #c8dcea;
+  color: #183040;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+#workskin .end-dream .end-label   { color: #5a8aa5; }
+#workskin .end-dream .end-title   { color: #122535; }
+#workskin .end-dream .end-text    { color: #2a4a60; }
+#workskin .end-dream .end-closing { color: #4a7a90; }
+#workskin .end-dream .end-divider { background: linear-gradient(90deg, transparent, #7aafc8, transparent); }
+
+/* ── ENDING II: AMBIGUOUS — deep navy ── */
+#workskin .end-ambiguous {
+  background: #060a14;
+  color: #c9d4e0;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+#workskin .end-ambiguous .end-label   { color: #7aafc8; }
+#workskin .end-ambiguous .end-title   { color: #d6e8f2; }
+#workskin .end-ambiguous .end-text    { color: #c9d4e0; }
+#workskin .end-ambiguous .end-closing { color: #7aafc8; }
+#workskin .end-ambiguous .end-divider { background: linear-gradient(90deg, transparent, #7aafc8, transparent); }
+
+/* ── ENDING III: REALITY — pure black ── */
+#workskin .end-reality {
+  background: #000000;
+  color: #c8c8c8;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+#workskin .end-reality .end-label   { color: #888888; }
+#workskin .end-reality .end-title   { color: #e0e0e0; }
+#workskin .end-reality .end-text    { color: #c8c8c8; }
+#workskin .end-reality .end-closing { color: #888888; }
+#workskin .end-reality .end-divider { background: linear-gradient(90deg, transparent, #666666, transparent); }
+#workskin .end-reality .back-link   { color: #888888; border-color: rgba(136,136,136,.3); }
+#workskin .end-reality .back-link:hover { color: #e0e0e0; border-color: #888888; }
+#workskin .end-reality .back-note   { color: #666666; }
+
+/* ── DETAILS / SUMMARY — interactive objects ── */
+
+/* Remove default triangle from all browsers */
+#workskin details.obj-details {
+  display: block;
+  margin: 0 1% 0;
+  width: 31%;
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* The clickable image card */
+#workskin summary.obj-summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  border: 1px solid rgba(168,196,216,.15);
+  background: rgba(12,21,32,.5);
+  margin-bottom: 0;
+}
+
+#workskin summary.obj-summary::-webkit-details-marker { display: none; }
+#workskin summary.obj-summary::marker { display: none; }
+
+#workskin summary.obj-summary:hover {
+  border-color: rgba(168,196,216,.5);
+}
+
+/* Image wrapper — aspect ratio via padding trick */
+/* Image wrapper — fixed height box */
+#workskin .obj-img-wrap {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  background: #0c1520;
+}
+
+/* Table fills the wrapper, fixed height */
+#workskin .img-center-table {
+  width: 100%;
+  height: 220px;
+  border-collapse: collapse;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cell centers the image both axes */
+#workskin .img-center-cell {
+  text-align: center;
+  vertical-align: middle;
+  padding: 0;
+}
+
+/* Image: auto width, full height — centers naturally */
+#workskin .obj-img {
+  height: 220px;
+  width: auto;
+  display: inline-block;
+  margin: 0 auto;
+}
+
+#workskin .obj-caption {
+  display: block;
+  padding: 0.7rem 0.5rem;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.55rem;
+  font-weight: 200;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #5a7a8a;
+  text-align: center;
+  border-top: 1px solid rgba(168,196,216,.08);
+}
+
+/* Ending revealed inside details — full width below */
+#workskin details[open] {
+  width: 100%;
+  display: block;
+  margin: 1rem 0 0;
+}
+
+#workskin details[open] ~ details.obj-details {
+  display: none;
+}
+
+/* ── BACK TO BEGINNING BUTTON ── */
+#workskin .back-btn {
+  text-align: center;
+  padding: 1.5rem 0 0.5rem;
+}
+
+#workskin .back-link {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 200;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #5a7a8a;
+  text-decoration: none;
+  border: 1px solid rgba(168,196,216,.2);
+  padding: 0.6rem 1.6rem;
+  display: inline-block;
+}
+
+#workskin .end-dream .back-link {
+  color: #4a7a90;
+  border-color: rgba(90,138,165,.4);
+}
+
+#workskin .end-dream .back-link:hover {
+  color: #183040;
+  border-color: #7aafc8;
+}
+
+#workskin .end-ambiguous .back-link {
+  color: #7aafc8;
+  border-color: rgba(122,175,200,.3);
+}
+
+#workskin .end-ambiguous .back-link:hover {
+  color: #d6e8f2;
+  border-color: #7aafc8;
+}
+
+#workskin .end-reality .back-link {
+  color: #c9b99a;
+  border-color: rgba(201,185,154,.3);
+}
+
+#workskin .end-reality .back-link:hover {
+  color: #f0ede8;
+  border-color: #c9b99a;
+}
+
+/* ── BACK NOTE ── */
+#workskin .back-note {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.55rem;
+  font-weight: 200;
+  letter-spacing: 0.15em;
+  color: #5a7a8a;
+  text-align: center;
+  font-style: italic;
+  margin-top: 0.6rem;
+  max-width: 360px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.8;
+}
+
+#workskin .end-dream .back-note    { color: #6a9aaa; }
+#workskin .end-ambiguous .back-note { color: #5a7a8a; }
+#workskin .end-reality .back-note  { color: #8a7a6a; }
+
+/* ── CHAPTER PAPER STYLE (caps 1-5 only) ── */
+/* Inspired by La_Temperanza's letter skin */
+
+#workskin .ch-paper {
+  background: #f5ede8;
+  color: #2a1a18;
+  padding: 2.5rem 2rem;
+  width: 88%;
+  margin: 1.2rem auto 1.5rem;
+  display: block;
+  border-left: 2px solid rgba(180,140,130,.25);
+  border-right: 2px solid rgba(180,140,130,.25);
+  box-shadow: 0 2px 18px rgba(0,0,0,.15), 0 1px 4px rgba(0,0,0,.1);
+}
+
+#workskin .ch-paper p {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.06rem;
+  line-height: 2.05;
+  font-weight: 300;
+  color: #2a1a18;
+  margin-bottom: 1.3rem;
+  text-align: justify;
+}
+
+#workskin .ch-paper em {
+  color: #6a3030;
+  font-style: italic;
+}
+
+#workskin .ch-paper .pq {
+  border-left: 2px solid #b08080;
+  padding: 0.7rem 1.2rem;
+  margin: 1.8rem 0;
+  color: #7a4040;
+  font-style: italic;
+  font-size: 1.08rem;
+  background: rgba(180,140,130,.08);
+  text-align: left;
+}
+
+#workskin .ch-paper .scene-break {
+  display: block;
+  text-align: center;
+  color: #a08080;
+  letter-spacing: 0.4em;
+  margin: 2rem 0;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 200;
+  text-transform: uppercase;
+}
+
+/* Top decorative line on the paper */
+#workskin .ch-paper::before {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c4a0a0, transparent);
+  margin: 0 auto 1.8rem;
+}
+
+/* Bottom decorative line */
+#workskin .ch-paper::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c4a0a0, transparent);
+  margin: 1.8rem auto 0;
+}
+
+/* ── CHAPTER LABEL BLOCK (style G) ── */
+#workskin .ch-title-block {
+  display: block;
+  padding: 1.8rem 0 0.6rem;
+}
+
+#workskin .ch-title-en {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 0.58rem;
+  font-weight: 200;
+  letter-spacing: 0.6em;
+  color: #5a7a8a;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.1rem;
+}
+
+#workskin .ch-title-ko {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 4.5rem;
+  font-weight: 400;
+  color: #0e1e2e;
+  display: block;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+  -webkit-text-stroke: 1px rgba(168,196,216,.28);
+}
+
+#workskin .ch-title-sub {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.35em;
+  color: rgba(168,196,216,.35);
+  display: block;
+  margin-top: 0.2rem;
+}
